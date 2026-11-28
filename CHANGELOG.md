@@ -5,6 +5,9 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-11-28
+- 08:50 ET: Listings refresh r27: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r27-2026-11-28)
+
 ## 2026-11-27
 - 00:08 ET: Listings refresh r26: +0 new, -15 sold/off-market, 26 price drops, 30 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
 
