@@ -5,6 +5,10 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-12-04
+- 14:27 ET: Webhook refresh 2026-12-04: -1 off-market (Realtor-confirmed); perm RN jobs refresh
+- 14:26 ET: Webhook refresh 2026-12-04: -1 off-market (Realtor-confirmed); perm RN jobs refresh
+
 ## 2026-12-03
 - 08:28 ET: Listings refresh 2026-12-03: -1 sold, 1 price drop (confirmed at source on realtor.com)
 - 08:27 ET: Listings refresh 2026-12-03: -1 sold, 1 price drop (confirmed at source on realtor.com)
