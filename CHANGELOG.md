@@ -5,6 +5,9 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-12-08
+- 14:42 ET: Weekly sweep 2026-12-08: +0 new, -5 sold/off-market, 3 price drops, 3 price changes; perm RN jobs 2425->2411 (weekly sweep r30-2026-12-08)
+
 ## 2026-12-07
 - 16:38 ET: Weekly sweep 2026-12-07: +0 new, -19 sold/off-market, 33 price drops, 34 price changes; perm RN jobs 2409->2425 (Vanderbilt 232, West Tennessee Healthcare 91, Dolly Parton Children's 24 kept from Nov 30 because their career sites failed; marked stale) (weekly sweep r29-2026-12-07)
 
