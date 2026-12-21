@@ -5,6 +5,10 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-12-21
+- 10:21 ET: Browser pass Dec 21: removed sold 2925 Bakers Chapel Church Rd, Big Sandy
+- 10:19 ET: Browser pass Dec 21: TN removed sold 2925 Bakers Chapel Church Rd, Big Sandy
+
 ## 2026-12-17
 - 10:25 ET: Browser pass Dec 17: TN Zillow batch, 1 sold removed (Dresden 114 W C Nursing Home Rd), 1 price drop (Troy 1773 Ella Grooms Rd to 415,000)
 
