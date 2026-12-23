@@ -5,6 +5,9 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-12-22
+- 23:22 ET: Weekly sweep 2026-12-22 (r32, finished Dec 22 night): +4 new land listings (3 big land near Henderson: 1700 Grooms Rd, 2424 Grooms Rd #12, 2500 Grooms Rd #11; 1 waterfall lot Stepping Stone Dr Lot 21A, Sevierville at 89,000 per the Dec 22 Zillow search); listing recheck stale (Zillow 403 / Realtor 429, old data kept); perm RN jobs kept
+
 ## 2026-12-21
 - 10:21 ET: Browser pass Dec 21: removed sold 2925 Bakers Chapel Church Rd, Big Sandy
 - 10:19 ET: Browser pass Dec 21: TN removed sold 2925 Bakers Chapel Church Rd, Big Sandy
