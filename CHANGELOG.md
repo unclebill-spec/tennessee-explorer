@@ -5,6 +5,10 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-12-28
+- 10:34 ET: Browser pass 2026-12-28: removed 3706 Hemingway Dr, Chattanooga (sold)
+- 10:32 ET: Browser pass 2026-12-28: removed 3706 Hemingway Dr, Chattanooga (sold)
+
 ## 2026-12-24
 - 10:11 ET: Browser pass 2026-12-24: 1036 Huffman Rd, Brighton 189000 -> 179000; removed 5600 Country Dr Apt 164, Nashville (off market, listing removed Dec 21 at 298990)
 
