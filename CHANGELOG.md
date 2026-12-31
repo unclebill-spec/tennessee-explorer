@@ -5,6 +5,14 @@ It is a sister site to the Kentucky Explorer (https://unclebill-spec.github.io/k
 Kentucky Explorer on Oct 1, 2026 and made generic per state, so its history up to that day is in the Kentucky CHANGELOG.
 New entries are added by `publish/publish.sh -m "message"`.
 
+## 2026-12-31
+- 10:17 ET: Browser pass 2026-12-31: 1080 6th St NE, Cleveland 224000 -> 195000; removed 1348 Weeks Dr NE, Cleveland (off market) and 811 Sunset Ave NW, Cleveland (sold); 532 Hunter Trl NE now contingent
+- 10:14 ET: Browser pass 2026-12-31: 1080 6th St NE, Cleveland 224000 -> 195000; removed 1348 Weeks Dr NE, Cleveland (off market) and 811 Sunset Ave NW, Cleveland (sold); 532 Hunter Trl NE now contingent
+- 10:10 ET: Browser pass 2026-12-31: 1080 6th St NE, Cleveland 224000 -> 195000; removed 1348 Weeks Dr NE, Cleveland (off market) and 811 Sunset Ave NW, Cleveland (sold); 532 Hunter Trl NE now contingent
+
+## 2026-12-29
+- 14:32 ET: Weekly sweep 2026-12-29: +0 new, -24 sold/off-market, 8 price drops, 8 price changes; perm RN jobs 1831->1788 (weekly sweep r33-2026-12-29)
+
 ## 2026-12-28
 - 10:34 ET: Browser pass 2026-12-28: removed 3706 Hemingway Dr, Chattanooga (sold)
 - 10:32 ET: Browser pass 2026-12-28: removed 3706 Hemingway Dr, Chattanooga (sold)
